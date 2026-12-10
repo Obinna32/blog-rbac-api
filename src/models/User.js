@@ -10,7 +10,7 @@ const userSchema = new mongoose.Schema({
         unique: true,
         lowercase: true,
         trim: true,
-        match: [/^\S+@\S+\.\S$/, 'Email is not valid']
+        match: [/^\S+@\S+\.\S+$/, 'Email is not valid']
     },
     password: {
         type: String,
